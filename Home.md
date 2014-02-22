@@ -2,6 +2,10 @@
 ##Digging Into The Developer Toolbox
 ###Work Smarter, Not Harder
 
+> “An apprentice carpenter may want only a hammer and saw, but a master craftsman employs many precision tools. Computer programming likewise requires sophisticated tools to cope with the complexity of real applications, and only practice with these tools will build skill in their use.”
+> – Robert L. Kruse, Data Structures and Program Design
+
+
 Every developer has their basic tools - a robust IDE, source control and a good bug tracker.
 
 But what else is in your toolbox? In this presentation I'll explore some additional tools and techniques that can increase your productivity and allow you to concentrate on developing great applications. At the end of this session you'll type less, be more comfortable with the command line and thinking about how you can work smarter with your new tools. For this presentation I will be using Linux and Windows but the concepts are platform agnostic! This presentation is about the hammers and screwdrivers in your toolbox. We don't care if they are Craftsman hammers or Stanley screwdrivers.​
