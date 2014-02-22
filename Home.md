@@ -31,50 +31,7 @@ You know about the command line (you don't need to be an expert!) and can edit s
 
 ##Resources / Links
 
-All the bookmarks below can also be found online: http://delicious.com/thecrumb/cfunited2010
 
-AutoHotkey & Alternatives
-
-AutoHotkey	 http://www.autohotkey.com
-TextExpander (Mac)	http://www.smileonmymac.com/TextExpander
-Typinator (Mac) http://www.ergonis.com/products/typinator
-Texter (Win)	 http://lifehacker.com/238306/lifehacker-code-texter-windows
-Launchers
-
-Find and Run Robot (Win)	http://www.donationcoder.com/Software/Mouser/findrun/index.html
-Launchy (Win, Mac)	 http://launchy.net
-Quicksilver (Mac)	 http://www.blacktree.com
-GnomeDo (Linux) http://do.davebsd.com
-Synapse (Linux) http://mhr3.blogspot.com/2010/11/introducing-synapse-acetylcholine.html
-Kupfer (Linux) http://kaizer.se/wiki/kupfer/
-Clipboard Utilities
-
-Ditto (Win)	 http://ditto-cp.sourceforge.net
-CLCL (Win)	 http://www.nakka.com/soft/clcl/index_eng.html
-PTHPasteboard (Mac)	 http://pth.com/products/pthpasteboard
-Glipper/Klipper (Linux)	 Available in Gnome and KDE
-Form Fill
-
-RoboForm	 http://www.roboform.com
-LastPass	 http://lastpass.com
-Lazarus	 http://lazarus.interclue.com
-Autofill (Firefox)	 https://addons.mozilla.org/en-US/firefox/addon/4775
-Virtual Desktops
-
-Built in by default – (Spaces – Mac), (Compiz – Linux)
-Dexpot (Win)	 http://dexpot.de/index.php?id=home
-VituaWin (Win) http://virtuawin.sourceforge.net
-Phone
-
-Tasker (Android) http://tasker.dinglisch.net/
-Llama (Android) http://lifehacker.com/5800147/llama-automates-nearly-any-setting-on-your-android-phone
-aTimeTool (iPhone) http://www.mcleaner.com/iphone_w/atimetool.shtml
-Misc
-
-Eclipse Full Screen	http://code.google.com/p/eclipse-fullscreen
-Cron (Win) http://www.nncron.ru
-Ant	 http://thecrumb.com/wiki/ant
-Selenium http://seleniumhq.org
 ##Legal Stuff
 This project contains notes, code examples and PDFs for my 2014 cf.Objective presentation.
 
