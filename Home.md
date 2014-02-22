@@ -10,15 +10,15 @@ Every developer has their basic tools - a robust IDE, source control and a good 
 
 But what else is in your toolbox? In this presentation I'll explore some additional tools and techniques that can increase your productivity and allow you to concentrate on developing great applications. At the end of this session you'll type less, be more comfortable with the command line and thinking about how you can work smarter with your new tools. For this presentation I will be using Linux and Windows but the concepts are platform agnostic! This presentation is about the hammers and screwdrivers in your toolbox. We don't care if they are Craftsman hammers or Stanley screwdrivers.​
 
-##Target Audience
+###Target Audience
 
 Anyone who wants to work smarter, type less and be more efficient in their day to day activities.
 
-##Assumed Knowledge
+###Assumed Knowledge
 
 You know about the command line (you don't need to be an expert!) and can edit simple scripts.
 
-##You will learn about
+###You Will Learn
 
 * Keyboard launchers - clean up that messy desktop and stop hunting for icons.
 * Grunt - the new Ant. Quick overview of what it can do.
