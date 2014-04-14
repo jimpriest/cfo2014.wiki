@@ -10,9 +10,9 @@
 
 Tools are important. But you are really trying to develop good working habits that maximize your time and reduce your effort. It’s not what we are trying to automate, but who.
 
-`Main Entry: au•to•mate`
-`Pronunciation: \ˈȯ-tə-ˌmāt\`
-`Function: verb `
+    `Main Entry: au•to•mate`
+    `Pronunciation: \ˈȯ-tə-ˌmāt\`
+    `Function: verb `
 `To convert to largely automatic operation `
 
 #### Three R’s
