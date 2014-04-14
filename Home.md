@@ -37,7 +37,7 @@ Your time is precious. Always consider how you can do repetitive tasks in less t
 
 While the mouse is a useful tool in some circumstances the majority of our time as coders is spent typing in code. The less we need to stop typing and move a mouse the more we can accomplish. Almost every application includes keyboard shortcuts. Take time to learn them.
 
-#### AutoHotkey
+#### [AutoHotkey](http://www.autohotkey.com/)
 
 AutoHotkey is a free, open-source utility for Windows. AutoHotkey unleashes the full potential of your keyboard (and mouse). With it you can:
 
@@ -52,9 +52,9 @@ A. Snippets are only available in your IDE. What happens when you are editing so
 
 See [code examples](https://github.com/jimpriest/cfo2014/tree/master/code)
 
-#### Zen Coding (need to update for Emmet)
+#### [Emmet](http://emmet.io/) (formerly Zen Coding)
 
-Zen Coding is difficult to describe – from their website: “the core of this plugin is a powerful abbreviation engine which allows you to expand expressions…into HTML code”. Zen Coding is available as a plugin for many editors including Eclipse. Zen Coding has a steep learning curve but can save a tremendous amount of typing:
+Emmet is difficult to describe – from their website: “the core of this plugin is a powerful abbreviation engine which allows you to expand expressions…into HTML code”. Emmet is available as a plugin for many editors including Sublime, Eclipse and IntelliJ. Emmet has a somewhat steep learning curve but can save a tremendous amount of typing:
 
 You Type
 
@@ -73,7 +73,7 @@ You Get
  `</ul>`
 `</div>`
 
-While you could replicate some of this functionality with AutoHotKey, Zen Coding is dynamic, giving you control as you type. Imagine what would happen if you combined them!
+While you could replicate some of this functionality with AutoHotKey, Emmet is dynamic, giving you control as you type. Imagine what would happen if you combined them!
 
 #### Browser URL Shortcuts
 
