@@ -10,10 +10,10 @@
 
 Tools are important. But you are really trying to develop good working habits that maximize your time and reduce your effort. It’s not what we are trying to automate, but who.
 
-    `Main Entry: au•to•mate`
-    `Pronunciation: \ˈȯ-tə-ˌmāt\`
-    `Function: verb `
-`To convert to largely automatic operation `
+    Main Entry: au•to•mate
+    Pronunciation: \ˈȯ-tə-ˌmāt\
+    Function: verb
+    To convert to largely automatic operation
 
 #### Three R’s
 
@@ -50,7 +50,7 @@ AutoHotkey can automate the tedious things you type over and over every day.
 Q. But my IDE already has something similar… why not use snippets in ColdFusion Builder/CFEclipse?
 A. Snippets are only available in your IDE. What happens when you are editing some code in Notepad? Sending an email with some code samples? Writing code documentation in Word? With AutoHotkey you can use the same ‘snippets’ everywhere – not just in your IDE.
 
-** ADD LINK TO CODE **
+See [code examples](https://github.com/jimpriest/cfo2014/tree/master/code)
 
 #### Zen Coding (need to update for Emmet)
 
