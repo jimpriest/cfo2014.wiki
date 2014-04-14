@@ -58,20 +58,20 @@ Emmet is difficult to describe – from their website: “the core of this plugi
 
 You Type
 
-`div#page>div.logo+ul#navigation>li*5>a`
+    div#page>div.logo+ul#navigation>li*5>a
 
 You Get
 
-`<div id="page">`
-`<div class="logo"></div>`
- `<ul id="navigation">`
-   `<li><a href=""></a></li>`
-   `<li><a href=""></a></li>`
-   `<li><a href=""></a></li>`
-   `<li><a href=""></a></li>`
-   `<li><a href=""></a></li>`
- `</ul>`
-`</div>`
+    <div id="page">
+     <div class="logo"></div>
+      <ul id="navigation">
+       <li><a href=""></a></li>
+       <li><a href=""></a></li>
+       <li><a href=""></a></li>
+       <li><a href=""></a></li>
+       <li><a href=""></a></li>
+     </ul>
+    </div>
 
 While you could replicate some of this functionality with AutoHotKey, Emmet is dynamic, giving you control as you type. Imagine what would happen if you combined them!
 
