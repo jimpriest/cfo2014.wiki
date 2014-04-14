@@ -1,5 +1,3 @@
-All the bookmarks below can also be found online: http://delicious.com/thecrumb/cfunited2010
-
 ## AutoHotkey & Alternatives
 
 * AutoHotkey (Win) http://www.autohotkey.com
