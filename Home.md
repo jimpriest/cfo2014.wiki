@@ -99,35 +99,43 @@ Is your desktop littered with icons for programs and documents? Do you have to h
 
 #### Virtual Desktops
 
-Hopefully you have two monitors but wouldn’t it be nice to have 4? Or 6? Virtual Desktops can do just that. Have a desktop dedicated to email. Another to your browser and yet another to you IDE tools. Easily switch between them with a keyboard shortcut.
-
--Eclipse Full Screen Plugin- Update for Sublime - IntelliJ (?)
-
-Make the most of your IDE screen real estate. This plugin will allow you to assign a shortcut key and will maximize the work area hiding all toolbars.
+Hopefully you have two monitors but wouldn't it be nice to have 4? Or 6? Virtual Desktops can do just that. Have a desktop dedicated to email. Another to your browser and yet another to your IDE. Easily switch between them with a keyboard shortcut.
 
 ### WORK SMARTER
 
 Don’t forget the tools you use every day. I recently cleaned up a huge spam mess on a Trac install by mashing up some ColdFusion, Ant and Selenium. You know these tools – just think outside-the-box for other uses.
 
-#### DOS / Shell (update for git bash)
+#### DOS / Shell / Git Bash
 
 Do you restart ColdFusion by clicking through 5 menus to get to the Services panel? Write a simple batch file to do it, and launch it with a AutoHotkey shortcut or through your launcher. With one batch file I can restart ALL my web related services at once.
 
-#### Ant - update w/Grunt
+See [code examples](https://github.com/jimpriest/cfo2014/tree/master/code)
 
-I love Ant and if you have not tried it yet you should. I maintain a wiki full of Ant links – see the resources section at the end of this article for a link.
+#### Ant / Grunt / Gulp 
+
+I love Ant and if you have not tried it yet you should. I maintain a [wiki of Ant resources and links.](http://thecrumb.com/wiki/ant).
+
+Ant is certainly still useful but checkout new tools like [Grunt, Bower and Yeoman](http://yeoman.io/) which allow you to easily configure a site with a simple command and automate chores like linting your code or minifying your CSS.
 
 #### ColdFusion (insert every other programming language here)
 
-Facing an odd problem? Don’t forget your favorite programming language! Remember all the things that ColdFusion makes easy: file and image manipulation. Generating PDFs. Zipping files. Don’t forget your favorite language when facing a difficult challenge.
+Facing an odd problem? Don’t forget your favorite programming language! Remember all the things that ColdFusion makes easy: 
+
+* File and image manipulation
+* Generating PDFs 
+* Zipping files
+* Email
+* Scheduling 
+
+Don’t forget your favorite language when facing a difficult challenge!
 
 #### Cron / -Windows 7 Scheduler-
 
-Do you fill out a timesheet every day? I do. But I don’t click though 5 menus to open it. I setup an automated cron job that starts the application every weekday at 4:00PM. I also use it to kick off batch scripts that restart my ColdFusion services and update my code from SVN every morning before I get to the office.
+Do you fill out a timesheet every day? I do. But I don’t click though 5 menus to open it. I setup an automated cron job that starts the application every weekday at 4:00PM. I also use it to kick off batch scripts that restart my ColdFusion services and update my code from Git every morning before I get to the office.
 
-Check out your computer BIOS to see if you can schedule when your computer powers on/off. You can also script this behavior.
+> Quick Tip: Check out your computer BIOS to see if you can schedule when your computer powers on/off. You can also script this behavior.
 
-#### Selenium - update with ? (js tools)
+#### Selenium
 
 Selenium is a great testing tool but you can also use it to easily record any time consuming repetitive task you do in your browser. Think outside-the-box!
 
