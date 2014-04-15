@@ -5,6 +5,9 @@
 > “An apprentice carpenter may want only a hammer and saw, but a master craftsman employs many precision tools. Computer programming likewise requires sophisticated tools to cope with the complexity of real applications, and only practice with these tools will build skill in their use.”
 > – Robert L. Kruse, Data Structures and Program Design
 
+_Don't want to read all this gibberish?  Skip to the [links and resources](https://github.com/jimpriest/cfo2014/wiki/Links-and-Resources)._
+
+
 ### WHY AUTOMATE
 #### Not What But Who
 
