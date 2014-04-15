@@ -141,11 +141,11 @@ Selenium is a great testing tool but you can also use it to easily record any ti
 
 ##Resources / Links
 
-* TODO - add links here
+* [Links and resources](https://github.com/jimpriest/cfo2014/wiki/Links-and-Resources)
 
 
 ##Legal Stuff
-This project contains notes, code examples and PDFs for my 2014 cf.Objective presentation.
+This project contains notes, code examples and other resources for my 2014 cf.Objective presentation.
 
 Everything is 'as is'. If you run this code and it formats your computer... not my fault.
 
