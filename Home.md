@@ -119,7 +119,9 @@ Ant is certainly still useful but checkout new tools like [Grunt, Bower and Yeom
 
 #### ColdFusion (insert every other programming language here)
 
-Facing an odd problem? Don’t forget your favorite programming language! Remember all the things that ColdFusion makes easy: 
+Facing an odd problem? Don’t forget your favorite programming language! 
+
+Remember all the things that ColdFusion makes easy: 
 
 * File and image manipulation
 * Generating PDFs 
@@ -129,9 +131,15 @@ Facing an odd problem? Don’t forget your favorite programming language! Rememb
 
 Don’t forget your favorite language when facing a difficult challenge!
 
-#### Cron / -Windows 7 Scheduler-
+#### Cron / ~~Windows 7 Scheduler~~
 
 Do you fill out a timesheet every day? I do. But I don’t click though 5 menus to open it. I setup an automated cron job that starts the application every weekday at 4:00PM. I also use it to kick off batch scripts that restart my ColdFusion services and update my code from Git every morning before I get to the office.
+
+Avoid Windows Task Scheduler if you can. It's complicated and I find it unreliable. YMMV.
+
+Cron is a simple text file and available on Windows, Mac and Linux!
+
+See [code examples](https://github.com/jimpriest/cfo2014/tree/master/code)
 
 > Quick Tip: Check out your computer BIOS to see if you can schedule when your computer powers on/off. You can also script this behavior.
 
@@ -142,7 +150,6 @@ Selenium is a great testing tool but you can also use it to easily record any ti
 ##Resources / Links
 
 * [Links and resources](https://github.com/jimpriest/cfo2014/wiki/Links-and-Resources)
-
 
 ##Legal Stuff
 This project contains notes, code examples and other resources for my 2014 cf.Objective presentation.
