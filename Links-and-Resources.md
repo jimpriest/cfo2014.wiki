@@ -2,16 +2,27 @@
 
 * AutoHotkey (Win) http://www.autohotkey.com
 * AutoIt (Win) http://www.autoitscript.com/site/autoit/
+* Texter (Win)	 http://lifehacker.com/238306/lifehacker-code-texter-windows
 * TextExpander (Mac)	http://www.smileonmymac.com/TextExpander
 * Typinator (Mac) http://www.ergonis.com/products/typinator
-* Texter (Win)	 http://lifehacker.com/238306/lifehacker-code-texter-windows
+* Keymando (Mac) http://keymando.com/
 * AutoKey (Linux) https://code.google.com/p/autokey/
 * [Turn Any Action Into a Keyboard Shortcut on Your Mac](http://lifehacker.com/5749811/turn-any-action-into-a-keyboard-shortcut-on-your-mac/all)
 
+### Terminals / Shell Replacements
+* Conemu (Win) https://code.google.com/p/conemu-maximus5/
+* cmder (Win) http://bliker.github.io/cmder/
+* TCC/LE (Win) http://jpsoft.com/tccle-cmd-replacement.html
+* Bashstrap (Mac) https://github.com/barryclark/bashstrap
 
-### Shell / Git Bash
+#### Shell / Git Bash
 * [Converting DOS Batch Files to Shell Scripts](http://www.tldp.org/LDP/abs/html/dosbatch.html)
 * Bash Introduction (slides) https://speakerdeck.com/62gerente/bash-introduction
+* [Command-line Basics and Tips](http://ebeab.com/2013/12/29/command-line-basics-and-tips/)
+
+#### Unix Command Line Utilities for Windows
+* Gow https://github.com/bmatzelle/gow
+* Git bash (installed w/Git)
 
 ### Launchers
 
@@ -51,6 +62,7 @@
 * Llama (Android) http://lifehacker.com/5800147/llama-automates-nearly-any-setting-on-your-android-phone
 * aTimeTool (iPhone) http://www.mcleaner.com/iphone_w/atimetool.shtml
 * [How to Turn Your Android Phone into a Fully-Automated Superphone](http://lifehacker.com/5599116/how-to-turn-your-android-phone-into-a-fully-automated-superphone/all)
+* [How to Make Your iPhone Read Your Mind](http://lifehacker.com/5908536/how-to-make-your-iphone-read-your-mind)
 
 ### Cron
 
@@ -60,7 +72,6 @@
 ### Installers
 * Chocolately (Win) https://chocolatey.org/
 * Ninite (Win, Linux) http://ninite.com/
-
 
 
 
