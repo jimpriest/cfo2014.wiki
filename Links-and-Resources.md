@@ -59,6 +59,7 @@
 ### Phone
 
 * Tasker (Android) http://tasker.dinglisch.net/
+* Automating Your World With Tasker http://www.thekludge.com/automating-your-world-with-tasker/
 * Llama (Android) http://lifehacker.com/5800147/llama-automates-nearly-any-setting-on-your-android-phone
 * aTimeTool (iPhone) http://www.mcleaner.com/iphone_w/atimetool.shtml
 * [How to Turn Your Android Phone into a Fully-Automated Superphone](http://lifehacker.com/5599116/how-to-turn-your-android-phone-into-a-fully-automated-superphone/all)
