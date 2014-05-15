@@ -15,6 +15,14 @@
 * TCC/LE (Win) http://jpsoft.com/tccle-cmd-replacement.html
 * Bashstrap (Mac) https://github.com/barryclark/bashstrap
 
+### Web
+* IFTTT https://ifttt.com/
+* Zapier https://zapier.com/
+* Cloudwork https://cloudwork.com/
+* Yahoo Pipes http://pipes.yahoo.com/pipes/
+* WeWiredWeb https://wewiredweb.com/editor/
+
+
 #### Shell / Git Bash
 * [Converting DOS Batch Files to Shell Scripts](http://www.tldp.org/LDP/abs/html/dosbatch.html)
 * Bash Introduction (slides) https://speakerdeck.com/62gerente/bash-introduction
