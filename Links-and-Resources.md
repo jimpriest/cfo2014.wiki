@@ -82,5 +82,7 @@
 * Chocolately (Win) https://chocolatey.org/
 * Ninite (Win, Linux) http://ninite.com/
 
-
+### Other Links
+Also check out Kitt's "Automate All Things" presentation which was also given at cfObjective 2014 and covers similar tools and concepts.
+https://www.dropbox.com/s/5y98t6towqysjtv/cfobjective2014-automate.pdf
 
