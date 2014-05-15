@@ -39,6 +39,7 @@
 * Alfred (Mac) http://www.alfredapp.com/
 * Do (was Gnome Do) (Linux) http://do.cooperteam.net/
 * Synapse (Linux) http://mhr3.blogspot.com/2010/11/introducing-synapse-acetylcholine.html
+* Skylight (Win) http://www.candylabs.com/skylight
 
 ### Clipboard Utilities
 
