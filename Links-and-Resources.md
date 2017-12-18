@@ -49,6 +49,7 @@
 * PTHPasteboard (Mac) http://pth.com/products/pthpasteboard/
 * Glipper/Klipper (Linux) Available in Gnome and KDE
 * Parcellite (Linux) http://parcellite.sourceforge.net/
+* CopyQ (cross platform) https://hluk.github.io/CopyQ/
 
 
 ### Form Fill
@@ -60,6 +61,7 @@
 
 ### Virtual Desktops
 
+* mDesktop (Win) https://getmdesktop.com/
 * Dexpot (Win)	 http://dexpot.de/index.php?id=home
 * VituaWin (Win) http://virtuawin.sourceforge.net
 * [Mission Control / Spaces](http://www.howtogeek.com/180677/mission-control-101-how-to-use-multiple-desktops-on-a-mac/) (Mac)
@@ -82,6 +84,9 @@
 ### Installers
 * Chocolately (Win) https://chocolatey.org/
 * Ninite (Win, Linux) http://ninite.com/
+
+### Other interesting tools
+* Bitnami (Cross platform) https://bitnami.com/
 
 ### Other Links
 Also check out Kitt's "Automate All Things" presentation which was also given at cfObjective 2014 and covers similar tools and concepts.
